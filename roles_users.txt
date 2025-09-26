@@ -1,0 +1,18 @@
+ADMIN
+✅ Full system access - Everything
+✅ User management - Create/edit/delete users
+✅ System configuration
+PHARMACIEN
+✅ All pharmacy operations - Sales, orders, stock management
+✅ Supplier management - Create/edit suppliers, manage orders
+✅ Order management - Create, edit, delete/cancel orders to suppliers
+✅ Stock updates - Update stock after receiving supplier orders
+✅ Price management - Modify medication prices
+❌ User management - Cannot add/edit users
+ASSISTANT
+✅ Sales operations - Sell products to customers
+✅ Automatic stock updates - Stock decreases automatically when selling
+✅ View operations - Can view stock, orders, suppliers (read-only)
+❌ Supplier transactions - Cannot create/edit orders to suppliers
+❌ Stock management - Cannot manually update stock
+❌ User management - Cannot add/edit users

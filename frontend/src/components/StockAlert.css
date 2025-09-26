@@ -1,0 +1,143 @@
+.stock-alert {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 1000;
+  max-width: 400px;
+  background: linear-gradient(135deg, #ff4757, #ff3742);
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(255, 71, 87, 0.4);
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  animation: slideInLeft 0.4s ease-out;
+}
+
+.stock-alert-header {
+  display: flex;
+  align-items: center;
+  padding: 16px 20px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  border-radius: 12px 12px 0 0;
+}
+
+.stock-alert-header:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.stock-alert-icon {
+  font-size: 20px;
+  margin-right: 12px;
+  animation: pulse 2s infinite;
+}
+
+.stock-alert-title {
+  flex: 1;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.stock-alert-toggle {
+  font-size: 12px;
+  opacity: 0.8;
+  transition: transform 0.2s ease;
+}
+
+.stock-alert-content {
+  padding: 0 20px 20px 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.stock-alert-message {
+  font-size: 13px;
+  opacity: 0.9;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.stock-alert-list {
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.stock-alert-item {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 8px;
+  border-left: 3px solid rgba(255, 255, 255, 0.3);
+}
+
+.stock-alert-item:last-child {
+  margin-bottom: 0;
+}
+
+.medicament-name {
+  font-weight: 600;
+  font-size: 13px;
+  margin-bottom: 4px;
+  line-height: 1.3;
+}
+
+.medicament-stock {
+  font-size: 12px;
+  opacity: 0.8;
+  font-weight: 500;
+}
+
+/* Animations */
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+/* Scrollbar styling */
+.stock-alert-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.stock-alert-list::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+}
+
+.stock-alert-list::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 3px;
+}
+
+.stock-alert-list::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+  .stock-alert {
+    left: 10px;
+    right: 10px;
+    max-width: none;
+  }
+  
+  .stock-alert-title {
+    font-size: 13px;
+  }
+  
+  .stock-alert-content {
+    padding: 0 16px 16px 16px;
+  }
+} 

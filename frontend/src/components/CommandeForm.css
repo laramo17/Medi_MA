@@ -1,0 +1,25 @@
+.commande-form {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.commande-form input[type="radio"] {
+  margin-right: 4px;
+}
+
+.commande-form label {
+  cursor: pointer;
+}
+
+.commande-form select,
+.commande-form input {
+  font-family: inherit;
+}
+
+.commande-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.commande-form button:disabled:hover {
+  transform: none;
+} 

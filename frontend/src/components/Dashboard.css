@@ -1,0 +1,277 @@
+.dashboard-container {
+  min-height: 100vh;
+  background: #f5f6fa;
+  display: flex;
+  flex-direction: column;
+}
+.dashboard-header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* space between logo and text */
+}
+
+.dashboard-logo {
+  width: 120px; /* adjust size */
+  height: 120px;
+  object-fit: contain;
+}
+
+.dashboard-header {
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  padding: 1.5rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dashboard-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #222;
+}
+
+.dashboard-header-user {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.dashboard-btn {
+  padding: 0.5rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.dashboard-btn-blue { background: #4f8cff; color: #fff; }
+.dashboard-btn-blue:hover { background: #1a5edb; }
+.dashboard-btn-green { background: #34c759; color: #fff; }
+.dashboard-btn-green:hover { background: #249944; }
+.dashboard-btn-red { background: #ff3b30; color: #fff; }
+.dashboard-btn-red:hover { background: #c1271a; }
+.dashboard-btn-purple { background: #a259ff; color: #fff; }
+.dashboard-btn-purple:hover { background: #6d2ed5; }
+.dashboard-btn-indigo { background: #6366f1; color: #fff; }
+.dashboard-btn-indigo:hover { background: #3730a3; }
+
+.dashboard-main {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.dashboard-sidebar {
+  width: 220px;
+  background: #fff;
+  border-right: 1px solid #e5e7eb;
+  padding: 2rem 1rem;
+}
+
+.dashboard-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.dashboard-sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border-radius: 6px;
+  background: none;
+  border: none;
+  font-size: 1rem;
+  color: #333;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.dashboard-sidebar-link.active, .dashboard-sidebar-link:hover {
+  background: #e6f0ff;
+  color: #1a5edb;
+}
+.dashboard-sidebar-icon {
+  font-size: 1.2rem;
+}
+
+.dashboard-content {
+  flex: 1;
+  padding: 2rem;
+  min-width: 0;
+}
+
+.dashboard-section {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+.dashboard-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.dashboard-table-wrapper {
+  overflow-x: auto;
+}
+
+.dashboard-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.dashboard-table th, .dashboard-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+.dashboard-table th {
+  background: #f5f6fa;
+  font-weight: 600;
+  color: #666;
+}
+.dashboard-table td {
+  color: #333;
+}
+.dashboard-link {
+  background: none;
+  border: none;
+  color: #4f8cff;
+  cursor: pointer;
+  margin-right: 0.5rem;
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+.dashboard-link:last-child {
+  margin-right: 0;
+}
+.dashboard-link-blue:hover { color: #1a5edb; }
+.dashboard-link-red { color: #ff3b30; }
+.dashboard-link-red:hover { color: #c1271a; }
+
+.dashboard-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+.dashboard-stat {
+  background: #f5f6fa;
+  border-radius: 8px;
+  padding: 1.2rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.dashboard-stat-green { border-left: 4px solid #34c759; }
+.dashboard-stat-red { border-left: 4px solid #ff3b30; }
+.dashboard-stat-yellow { border-left: 4px solid #ffd600; }
+.dashboard-stat-title { color: #666; font-size: 1rem; }
+.dashboard-stat-value { color: #222; font-size: 1.5rem; font-weight: 700; }
+.dashboard-stat-change-green { color: #34c759; font-weight: 600; }
+.dashboard-stat-change-red { color: #ff3b30; font-weight: 600; }
+
+.dashboard-activity {
+  margin-top: 2rem;
+}
+.dashboard-activity h3 {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+.dashboard-activity ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.dashboard-activity li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.7rem;
+  color: #444;
+  font-size: 1rem;
+}
+.dashboard-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 0.5rem;
+}
+.dashboard-dot-green { background: #34c759; }
+.dashboard-dot-blue { background: #4f8cff; }
+.dashboard-dot-yellow { background: #ffd600; }
+.dashboard-activity-time {
+  color: #888;
+  font-size: 0.9rem;
+  margin-left: 0.5rem;
+}
+
+@media (max-width: 900px) {
+  .dashboard-main {
+    flex-direction: column;
+  }
+  .dashboard-sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard-content {
+    padding: 1rem;
+  }
+  .dashboard-section {
+    padding: 1rem;
+  }
+  .dashboard-header {
+    padding: 1rem;
+  }
+}
+
+/* Role badges */
+.role-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.role-admin {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.role-pharmacien {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.role-assistant {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+/* Primary button styling */
+.dashboard-btn-primary {
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+}
+
+.dashboard-btn-primary:hover {
+  background-color: #2563eb;
+} 
